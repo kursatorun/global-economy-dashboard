@@ -1,0 +1,39 @@
+stages:
+  - deploy
+
+pages:
+  stage: deploy
+  image: alpine:3.20
+  script:
+    - |
+      required_files="
+      index.html
+      app.js
+      styles.css
+      README.md
+      LICENSE
+      .nojekyll
+      data/raw/index.html
+      data/raw/world_bank_gdp_growth.json
+      data/raw/world_bank_gdp_per_capita.json
+      data/raw/world_bank_inflation.json
+      data/raw/world_bank_unemployment.json
+      data/processed/economic_data.csv
+      data/processed/economic_data.json
+      data/processed/analysis.json
+      data/processed/metadata.json
+      "
+      for file in $required_files; do
+        if [ ! -f "$file" ]; then
+          echo "Missing required GitLab Pages asset: $file" >&2
+          exit 1
+        fi
+      done
+    - mkdir -p public
+    - cp index.html app.js styles.css README.md LICENSE .nojekyll public/
+    - cp -R data public/data
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'

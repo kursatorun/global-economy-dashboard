@@ -28,7 +28,7 @@ Open <http://localhost:8000>. Serve the directory over HTTP (rather than opening
 
 ## Live demonstration guide
 
-1. Start the local HTTP server using the command above, or open the GitHub Pages site after deployment. Confirm the World Bank source badge, coverage, metric labels and observation counts are visible.
+1. Start the local HTTP server using the command above, or open the deployed GitHub Pages or GitLab Pages site. Confirm the World Bank source badge, coverage, metric labels and observation counts are visible.
 2. Change the **Indicator** to switch the time-series and ranking views. Hover a point or bar to inspect the country, value and observation year.
 3. Use **Select all / Clear** or individual economy checkboxes. Compare the same indicator across a subset of countries.
 4. Change the year start and end. The time series, latest-in-range ranking, scatter plot, correlation matrix, table and filtered CSV update together. The start and end controls prevent an inverted range.
@@ -75,11 +75,18 @@ The workflow in `.github/workflows/pages.yml` publishes this repository’s root
 
 The Pages build does not download data, so it remains deterministic and deploys the reviewed snapshot. To refresh, run both Python scripts, review the raw and processed file changes, then commit and push them with the site changes. GitHub Pages has no API credentials and serves the committed snapshot only.
 
+## GitLab Pages deployment
+
+The root `.gitlab-ci.yml` adds a separate GitLab Pages deployment and does not change the GitHub Actions workflow. Push the project to GitLab and push `.gitlab-ci.yml` plus the site and data files to the project’s **default branch**. The `pages` job checks for every required entrypoint, stylesheet, script, raw JSON snapshot and processed data file; it then stages them under `public/` and publishes that directory as a static site. Review the pipeline’s `pages` job for its result and find the generated URL in **Deploy → Pages**.
+
+The job copies `index.html`, `app.js`, `styles.css`, `README.md`, `LICENSE`, `.nojekyll` and the complete `data/` directory, including both `raw/` and `processed/`. The dashboard’s local styles, scripts, JSON requests and download links are relative paths, so they work under GitLab’s project Pages path as well as a root-domain site. Plotly.js and fonts continue to load from their existing public CDNs. No runtime backend, API token or data download is required; the deployment serves the committed snapshot. To publish refreshed data, regenerate and commit the raw and processed datasets, then push to the default branch.
+
 ## Project structure
 
 ```text
 .
 ├── .github/workflows/pages.yml
+├── .gitlab-ci.yml
 ├── app.js
 ├── data/
 │   ├── raw/                  # Original World Bank API JSON
