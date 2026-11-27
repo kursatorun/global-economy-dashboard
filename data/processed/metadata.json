@@ -1,0 +1,109 @@
+{
+  "source": "World Bank, World Development Indicators (WDI), API v2",
+  "source_url": "https://api.worldbank.org/v2/",
+  "api_endpoint_template": "https://api.worldbank.org/v2/country/{countries}/indicator/{indicator}?date=2000:2024&format=json&per_page=20000",
+  "retrieved_by": "scripts/fetch_data.py",
+  "years": {
+    "start": 2000,
+    "end": 2024
+  },
+  "countries": [
+    "TUR",
+    "POL",
+    "DEU",
+    "FRA",
+    "ESP",
+    "GBR",
+    "USA",
+    "CHN",
+    "JPN",
+    "IND"
+  ],
+  "raw_snapshots": {
+    "gdp_growth": {
+      "file": "data/raw/world_bank_gdp_growth.json",
+      "api_url": "https://api.worldbank.org/v2/country/TUR;POL;DEU;FRA;ESP;GBR;USA;CHN;JPN;IND/indicator/NY.GDP.MKTP.KD.ZG?date=2000:2024&format=json&per_page=20000",
+      "sha256": "c0810fa97c18b59a84b99c087451230a5d9164ea01c401140807de6ccfd86ec8",
+      "byte_length": 53703,
+      "observations": 250,
+      "missing_values": 0,
+      "source_last_updated": "2026-11-11"
+    },
+    "gdp_per_capita": {
+      "file": "data/raw/world_bank_gdp_per_capita.json",
+      "api_url": "https://api.worldbank.org/v2/country/TUR;POL;DEU;FRA;ESP;GBR;USA;CHN;JPN;IND/indicator/NY.GDP.PCAP.KD?date=2000:2024&format=json&per_page=20000",
+      "sha256": "4cfb4851e4a4c30bb10209ab23e0fbd28d8c35e704084df4402cbd67ed288e18",
+      "byte_length": 56138,
+      "observations": 250,
+      "missing_values": 0,
+      "source_last_updated": "2026-11-11"
+    },
+    "inflation": {
+      "file": "data/raw/world_bank_inflation.json",
+      "api_url": "https://api.worldbank.org/v2/country/TUR;POL;DEU;FRA;ESP;GBR;USA;CHN;JPN;IND/indicator/FP.CPI.TOTL.ZG?date=2000:2024&format=json&per_page=20000",
+      "sha256": "18c6daaf06f1f79f71e49cbb85e96b3ef5bd9ef5560f27a7b0e15399eb3d06a9",
+      "byte_length": 56963,
+      "observations": 250,
+      "missing_values": 0,
+      "source_last_updated": "2026-11-11"
+    },
+    "unemployment": {
+      "file": "data/raw/world_bank_unemployment.json",
+      "api_url": "https://api.worldbank.org/v2/country/TUR;POL;DEU;FRA;ESP;GBR;USA;CHN;JPN;IND/indicator/SL.UEM.TOTL.ZS?date=2000:2024&format=json&per_page=20000",
+      "sha256": "3b2db6fb61d415293fce8aa7f59ae62365a8613a6828d040e4f58df46154f750",
+      "byte_length": 61670,
+      "observations": 250,
+      "missing_values": 0,
+      "source_last_updated": "2026-11-11"
+    }
+  },
+  "snapshot_missing_values": 0,
+  "license": "World Bank data is generally available under the Creative Commons Attribution 4.0 International license (CC BY 4.0); individual indicator metadata and third-party data may carry additional terms. See the World Bank data terms before redistribution.",
+  "license_url": "https://datacatalog.worldbank.org/public-licenses",
+  "indicators": {
+    "gdp_growth": {
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "label": "GDP growth (annual %)",
+      "unit": "%",
+      "raw_file": "world_bank_gdp_growth.json"
+    },
+    "gdp_per_capita": {
+      "code": "NY.GDP.PCAP.KD",
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "constant 2015 US$",
+      "raw_file": "world_bank_gdp_per_capita.json"
+    },
+    "inflation": {
+      "code": "FP.CPI.TOTL.ZG",
+      "label": "Inflation, consumer prices (annual %)",
+      "unit": "%",
+      "raw_file": "world_bank_inflation.json"
+    },
+    "unemployment": {
+      "code": "SL.UEM.TOTL.ZS",
+      "label": "Unemployment, total (% of total labor force, modeled ILO estimate)",
+      "unit": "%",
+      "raw_file": "world_bank_unemployment.json"
+    }
+  },
+  "transformations": [
+    "Extract country ISO3 code, country label, year and numeric value from each JSON response.",
+    "For duplicate country/year records within an indicator response, retain the last API occurrence.",
+    "Outer-join indicator observations on ISO3 country code and year.",
+    "Complete the requested 10-country by 25-year grid (250 country-year rows).",
+    "Preserve missing indicator values as null/NaN; do not impute or interpolate.",
+    "Keep GDP per capita in constant 2015 US dollars; do not rescale.",
+    "Sort processed rows by country label and year; exports retain source numeric precision.",
+    "Calculate period means from available observations only and report each sample count.",
+    "Calculate Pearson r from pairwise-complete pooled country-year observations and report n."
+  ],
+  "missing_values": "World Bank null values remain missing in processed output and are omitted only from calculations that explicitly report their available observation count.",
+  "limitations": [
+    "The latest year may have incomplete reporting; the dashboard labels each metric's actual latest observation.",
+    "World Bank estimates and revisions can change; rerunning the fetch may produce updated source data.",
+    "Modeled ILO unemployment is not directly interchangeable with national survey estimates.",
+    "Inflation and GDP growth are annual percentage changes; they are not price or output levels.",
+    "Pooled correlations can be influenced by country-level differences and missingness; correlation is not causation.",
+    "These four indicators do not capture all dimensions of economic welfare or distribution."
+  ]
+}

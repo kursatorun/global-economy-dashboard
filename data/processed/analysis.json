@@ -1,0 +1,740 @@
+{
+  "latest": {
+    "gdp_growth": {
+      "CHN": {
+        "country": "China",
+        "year": 2024,
+        "value": 4.95830378788091
+      },
+      "DEU": {
+        "country": "Germany",
+        "year": 2024,
+        "value": -0.495851897260366
+      },
+      "ESP": {
+        "country": "Spain",
+        "year": 2024,
+        "value": 3.45525405630191
+      },
+      "FRA": {
+        "country": "France",
+        "year": 2024,
+        "value": 1.19046798275883
+      },
+      "GBR": {
+        "country": "United Kingdom",
+        "year": 2024,
+        "value": 1.08027716858781
+      },
+      "IND": {
+        "country": "India",
+        "year": 2024,
+        "value": 7.09927893176518
+      },
+      "JPN": {
+        "country": "Japan",
+        "year": 2024,
+        "value": -0.240084236041696
+      },
+      "POL": {
+        "country": "Poland",
+        "year": 2024,
+        "value": 3.02841630700273
+      },
+      "TUR": {
+        "country": "Turkiye",
+        "year": 2024,
+        "value": 3.3276230893799
+      },
+      "USA": {
+        "country": "United States",
+        "year": 2024,
+        "value": 2.79318715363841
+      }
+    },
+    "gdp_per_capita": {
+      "CHN": {
+        "country": "China",
+        "year": 2024,
+        "value": 13119.1076099516
+      },
+      "DEU": {
+        "country": "Germany",
+        "year": 2024,
+        "value": 44027.7631554469
+      },
+      "ESP": {
+        "country": "Spain",
+        "year": 2024,
+        "value": 29245.2192451729
+      },
+      "FRA": {
+        "country": "France",
+        "year": 2024,
+        "value": 39683.3953489029
+      },
+      "GBR": {
+        "country": "United Kingdom",
+        "year": 2024,
+        "value": 47900.9680144146
+      },
+      "IND": {
+        "country": "India",
+        "year": 2024,
+        "value": 2366.8328910323
+      },
+      "JPN": {
+        "country": "Japan",
+        "year": 2024,
+        "value": 37976.6371788298
+      },
+      "POL": {
+        "country": "Poland",
+        "year": 2024,
+        "value": 18000.5034591285
+      },
+      "TUR": {
+        "country": "Turkiye",
+        "year": 2024,
+        "value": 15395.0278894893
+      },
+      "USA": {
+        "country": "United States",
+        "year": 2024,
+        "value": 66856.5131698371
+      }
+    },
+    "inflation": {
+      "CHN": {
+        "country": "China",
+        "year": 2024,
+        "value": 0.218128938439177
+      },
+      "DEU": {
+        "country": "Germany",
+        "year": 2024,
+        "value": 2.2564981433876
+      },
+      "ESP": {
+        "country": "Spain",
+        "year": 2024,
+        "value": 2.77406987275873
+      },
+      "FRA": {
+        "country": "France",
+        "year": 2024,
+        "value": 1.99742599742599
+      },
+      "GBR": {
+        "country": "United Kingdom",
+        "year": 2024,
+        "value": 3.2715729463592
+      },
+      "IND": {
+        "country": "India",
+        "year": 2024,
+        "value": 4.9530355097366
+      },
+      "JPN": {
+        "country": "Japan",
+        "year": 2024,
+        "value": 2.7385368163524
+      },
+      "POL": {
+        "country": "Poland",
+        "year": 2024,
+        "value": 3.79060897630196
+      },
+      "TUR": {
+        "country": "Turkiye",
+        "year": 2024,
+        "value": 58.5064492168435
+      },
+      "USA": {
+        "country": "United States",
+        "year": 2024,
+        "value": 2.94952520485207
+      }
+    },
+    "unemployment": {
+      "CHN": {
+        "country": "China",
+        "year": 2024,
+        "value": 4.59
+      },
+      "DEU": {
+        "country": "Germany",
+        "year": 2024,
+        "value": 3.4
+      },
+      "ESP": {
+        "country": "Spain",
+        "year": 2024,
+        "value": 11.4
+      },
+      "FRA": {
+        "country": "France",
+        "year": 2024,
+        "value": 7.4
+      },
+      "GBR": {
+        "country": "United Kingdom",
+        "year": 2024,
+        "value": 4.361
+      },
+      "IND": {
+        "country": "India",
+        "year": 2024,
+        "value": 4.173
+      },
+      "JPN": {
+        "country": "Japan",
+        "year": 2024,
+        "value": 2.5
+      },
+      "POL": {
+        "country": "Poland",
+        "year": 2024,
+        "value": 2.807
+      },
+      "TUR": {
+        "country": "Turkiye",
+        "year": 2024,
+        "value": 8.8
+      },
+      "USA": {
+        "country": "United States",
+        "year": 2024,
+        "value": 4.022
+      }
+    }
+  },
+  "pooled_period_means": {
+    "gdp_growth": {
+      "2000-2009": {
+        "mean": 3.383080441812488,
+        "observations": 100
+      },
+      "2015-2024": {
+        "mean": 2.92879346170235,
+        "observations": 100
+      }
+    },
+    "gdp_per_capita": {
+      "2000-2009": {
+        "mean": 24395.292465741917,
+        "observations": 100
+      },
+      "2015-2024": {
+        "mean": 29449.776372440752,
+        "observations": 100
+      }
+    },
+    "inflation": {
+      "2000-2009": {
+        "mean": 4.422858354520468,
+        "observations": 100
+      },
+      "2015-2024": {
+        "mean": 5.1573385433263015,
+        "observations": 100
+      }
+    },
+    "unemployment": {
+      "2000-2009": {
+        "mean": 8.16053,
+        "observations": 100
+      },
+      "2015-2024": {
+        "mean": 6.568770000000001,
+        "observations": 100
+      }
+    }
+  },
+  "period_means": {
+    "gdp_growth": {
+      "CHN": {
+        "2000-2009": {
+          "mean": 10.374235454315798,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 5.788978413301819,
+          "observations": 10
+        }
+      },
+      "DEU": {
+        "2000-2009": {
+          "mean": 0.7901327499786349,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 0.9018409807643757,
+          "observations": 10
+        }
+      },
+      "ESP": {
+        "2000-2009": {
+          "mean": 2.6056200805705583,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 2.225815725789914,
+          "observations": 10
+        }
+      },
+      "FRA": {
+        "2000-2009": {
+          "mean": 1.5633027065015543,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 1.2471893374499354,
+          "observations": 10
+        }
+      },
+      "GBR": {
+        "2000-2009": {
+          "mean": 1.7443532579124867,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 1.5174624263623269,
+          "observations": 10
+        }
+      },
+      "IND": {
+        "2000-2009": {
+          "mean": 6.284581598257992,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 5.920396731596666,
+          "observations": 10
+        }
+      },
+      "JPN": {
+        "2000-2009": {
+          "mean": 0.4861387509618522,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 0.5747325863457288,
+          "observations": 10
+        }
+      },
+      "POL": {
+        "2000-2009": {
+          "mean": 3.962771518457692,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 3.686681700821471,
+          "observations": 10
+        }
+      },
+      "TUR": {
+        "2000-2009": {
+          "mean": 4.101069903823396,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 4.91530017860908,
+          "observations": 10
+        }
+      },
+      "USA": {
+        "2000-2009": {
+          "mean": 1.9185983973449166,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 2.5095365359821873,
+          "observations": 10
+        }
+      }
+    },
+    "gdp_per_capita": {
+      "CHN": {
+        "2000-2009": {
+          "mean": 3504.655470245817,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 10570.68623357548,
+          "observations": 10
+        }
+      },
+      "DEU": {
+        "2000-2009": {
+          "mean": 36518.45076250414,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 43572.906916176995,
+          "observations": 10
+        }
+      },
+      "ESP": {
+        "2000-2009": {
+          "mean": 25900.27273045802,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 27417.547216903098,
+          "observations": 10
+        }
+      },
+      "FRA": {
+        "2000-2009": {
+          "mean": 34727.099372227836,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 37958.241814696645,
+          "observations": 10
+        }
+      },
+      "GBR": {
+        "2000-2009": {
+          "mean": 42291.835660392906,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 46724.60885396263,
+          "observations": 10
+        }
+      },
+      "IND": {
+        "2000-2009": {
+          "mean": 932.9522881562825,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 1935.3119204700972,
+          "observations": 10
+        }
+      },
+      "JPN": {
+        "2000-2009": {
+          "mean": 32791.32101680814,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 36736.68632231215,
+          "observations": 10
+        }
+      },
+      "POL": {
+        "2000-2009": {
+          "mean": 8690.71432168211,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 15330.512553531798,
+          "observations": 10
+        }
+      },
+      "TUR": {
+        "2000-2009": {
+          "mean": 7255.501729094828,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 12945.428527667578,
+          "observations": 10
+        }
+      },
+      "USA": {
+        "2000-2009": {
+          "mean": 51340.12130584906,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 61305.833365111015,
+          "observations": 10
+        }
+      }
+    },
+    "inflation": {
+      "CHN": {
+        "2000-2009": {
+          "mean": 1.8726905716513058,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 1.5831164550073769,
+          "observations": 10
+        }
+      },
+      "DEU": {
+        "2000-2009": {
+          "mean": 1.5908691415571956,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 2.398055036185635,
+          "observations": 10
+        }
+      },
+      "ESP": {
+        "2000-2009": {
+          "mean": 2.9625871431353223,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 2.1094820753963583,
+          "observations": 10
+        }
+      },
+      "FRA": {
+        "2000-2009": {
+          "mean": 1.7282133703829072,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 1.8431951454254183,
+          "observations": 10
+        }
+      },
+      "GBR": {
+        "2000-2009": {
+          "mean": 1.941710621793047,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 2.946061113603387,
+          "observations": 10
+        }
+      },
+      "IND": {
+        "2000-2009": {
+          "mean": 5.530636014428758,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 4.990775244647786,
+          "observations": 10
+        }
+      },
+      "JPN": {
+        "2000-2009": {
+          "mean": -0.25515527852739756,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 1.0856115983602845,
+          "observations": 10
+        }
+      },
+      "POL": {
+        "2000-2009": {
+          "mean": 3.516674134070962,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 4.275594200935523,
+          "observations": 10
+        }
+      },
+      "TUR": {
+        "2000-2009": {
+          "mean": 22.771226912576132,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 27.464972525084484,
+          "observations": 10
+        }
+      },
+      "USA": {
+        "2000-2009": {
+          "mean": 2.569130914136438,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 2.8765220386167627,
+          "observations": 10
+        }
+      }
+    },
+    "unemployment": {
+      "CHN": {
+        "2000-2009": {
+          "mean": 4.298,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 4.634,
+          "observations": 10
+        }
+      },
+      "DEU": {
+        "2000-2009": {
+          "mean": 9.026799999999998,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 3.6126999999999994,
+          "observations": 10
+        }
+      },
+      "ESP": {
+        "2000-2009": {
+          "mean": 11.2593,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 15.5333,
+          "observations": 10
+        }
+      },
+      "FRA": {
+        "2000-2009": {
+          "mean": 8.697999999999999,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 8.517100000000001,
+          "observations": 10
+        }
+      },
+      "GBR": {
+        "2000-2009": {
+          "mean": 5.3878,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 4.4254,
+          "observations": 10
+        }
+      },
+      "IND": {
+        "2000-2009": {
+          "mean": 7.6043,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 6.4434,
+          "observations": 10
+        }
+      },
+      "JPN": {
+        "2000-2009": {
+          "mean": 4.6735,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 2.7488,
+          "observations": 10
+        }
+      },
+      "POL": {
+        "2000-2009": {
+          "mean": 14.8432,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 4.0369,
+          "observations": 10
+        }
+      },
+      "TUR": {
+        "2000-2009": {
+          "mean": 10.2753,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 11.0578,
+          "observations": 10
+        }
+      },
+      "USA": {
+        "2000-2009": {
+          "mean": 5.5390999999999995,
+          "observations": 10
+        },
+        "2015-2024": {
+          "mean": 4.6783,
+          "observations": 10
+        }
+      }
+    }
+  },
+  "pearson_correlations": {
+    "gdp_growth": {
+      "gdp_growth": {
+        "pearson_r": 1.0,
+        "n": 250
+      },
+      "gdp_per_capita": {
+        "pearson_r": -0.5122779452794026,
+        "n": 250
+      },
+      "inflation": {
+        "pearson_r": 0.13931084130774793,
+        "n": 250
+      },
+      "unemployment": {
+        "pearson_r": -0.11359125905032444,
+        "n": 250
+      }
+    },
+    "gdp_per_capita": {
+      "gdp_growth": {
+        "pearson_r": -0.5122779452794027,
+        "n": 250
+      },
+      "gdp_per_capita": {
+        "pearson_r": 1.0,
+        "n": 250
+      },
+      "inflation": {
+        "pearson_r": -0.2701374685871123,
+        "n": 250
+      },
+      "unemployment": {
+        "pearson_r": -0.2259314194461902,
+        "n": 250
+      }
+    },
+    "inflation": {
+      "gdp_growth": {
+        "pearson_r": 0.13931084130774793,
+        "n": 250
+      },
+      "gdp_per_capita": {
+        "pearson_r": -0.2701374685871123,
+        "n": 250
+      },
+      "inflation": {
+        "pearson_r": 0.9999999999999998,
+        "n": 250
+      },
+      "unemployment": {
+        "pearson_r": 0.08818145820437638,
+        "n": 250
+      }
+    },
+    "unemployment": {
+      "gdp_growth": {
+        "pearson_r": -0.11359125905032444,
+        "n": 250
+      },
+      "gdp_per_capita": {
+        "pearson_r": -0.2259314194461902,
+        "n": 250
+      },
+      "inflation": {
+        "pearson_r": 0.08818145820437637,
+        "n": 250
+      },
+      "unemployment": {
+        "pearson_r": 0.9999999999999999,
+        "n": 250
+      }
+    }
+  },
+  "correlation_population": "Pooled country-year observations, pairwise complete",
+  "caveat": "Pearson correlation describes linear association in the pooled observations; it does not establish causation and may reflect between-country differences."
+}
